@@ -1,5 +1,9 @@
 # One UI Theme for Home Assistant
 
+<p align="center">
+  <img src="assets/logo.png" width="180" alt="One UI Theme abstract layered-surface logo">
+</p>
+
 A community-created Home Assistant theme inspired by Samsung One UI. It brings
 an AMOLED-friendly dark mode, a clean neutral light mode, Samsung-blue active
 states, rounded surfaces, restrained shadows, and consistent semantic colors
@@ -16,6 +20,15 @@ Samsung and One UI are trademarks of their respective owner.
 - Rounded cards, dialogs, controls, and sidebar selection
 - Current Home Assistant semantic color and component variables
 - Theme YAML only: no card-mod, custom cards, JavaScript, or integrations
+
+## Screenshots
+
+Real Home Assistant screenshots for the light and dark variants are still
+needed. No suitable captures of this theme were available locally, and this
+project does not use fabricated dashboard screenshots.
+
+- [ ] Add `assets/screenshots/light.png`
+- [ ] Add `assets/screenshots/dark.png`
 
 ## Install with HACS
 
